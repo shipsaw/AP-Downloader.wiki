@@ -28,3 +28,7 @@ Any products that have not been downloaded will have a red warning icon and can 
 
 Clicking download will download the selected addons and extras to the previously-set Downloads folder
 ## Additional Settings
+By editing appsettings.json you can change some advanced features of AP Downloader
+* By Changing the "DbConnectionString" value you can point to a different product database
+* ConcurrentDownloads sets the amount of simultaneous downloads that this program attempts.  The default is three which seemed to work well in testing, but can be adjusted to see what amount gets the shortest total download time.
+* TimeoutMinutes is the total time a download will go on before giving up.  The default is 60 minutes, but if your internet is slow you may want this increased.  Note that if a download fails you don't lose progress, you can just run the downloads again on the remaining missing/out of date stock.

@@ -19,7 +19,7 @@ If this is your first time running AP Downloader it is recommended that you visi
 * The download folder is where download zips are saved, they are kept in 4 folders corresponding to the 4 types of files: Base Products, Extra Stock, Branding Patches, Livery Packs. If you have an existing folder of AP .zip files, you can select this folder as your download folder, hit "Apply", then sort the files into AP Downloader's 4-folder structure by clicking "Organize Folder"
 * The RailWorks Location is the path of the folder that contains your Railworks.exe executable, most commonly "../Steamapps/common/Railworks" If you don't supply a valid RailWorks install you will not be able to set this folder location and install addons.
 
-*** Download Page
+### Download Page
 This page is where your addon's status is checked, and where you can choose to download your products. 
 
 Any products that have been updated since you last time downloaded will have a yellow warning icon on them and be selectable by the "Select out of date packs" checkbox.

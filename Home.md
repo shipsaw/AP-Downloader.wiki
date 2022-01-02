@@ -26,6 +26,11 @@ Any products that have been updated since you last time downloaded will have a y
 
 Any products that have not been downloaded will have a red warning icon and can be selected with the "Select missing packs" checkbox
 
+### Install Page
+This page is where you install your downloaded addons.  By default the most-recently downloaded addons appear, but if "All Downloads" is clicked it will pull up all AP zip files in the download folder.  Installing is disabled if the program is not being run as Administrator.
+
+Clicking "Install" Launches silent installs for all the selected products.  If you exit at mid-point there is no record of what has been installed, so this is not recommended.
+
 Clicking download will download the selected addons and extras to the previously-set Downloads folder
 ## Additional Settings
 By editing appsettings.json you can change some advanced features of AP Downloader
